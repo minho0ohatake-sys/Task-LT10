@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header,
+footer {
+  padding: 20px;
+  background-color: #f3f4f6;
+}
+
+main {
+  padding: 20px;
+  min-height: 70vh;
+}
+
+nav a {
+  margin-right: 12px;
+}
